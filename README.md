@@ -69,7 +69,8 @@ Petunjuk Menjalankan Program
 2. Pastikan semua file berada dalam package Bioskop.
 3. Klik kanan pada Main.java → Run File (Shift + F6).
 4. Program akan menampilkan menu utama:
-   <img width="601" height="272" alt="image" src="https://github.com/user-attachments/assets/0691368b-7809-4211-a275-260d25f854eb" />
+   
+<img width="601" height="272" alt="image" src="https://github.com/user-attachments/assets/0691368b-7809-4211-a275-260d25f854eb" />
 
 Struktur Program
 Semua file berada dalam satu package bernama Bioskop, dengan empat kelas utama:
